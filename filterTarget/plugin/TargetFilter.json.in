@@ -1,0 +1,13 @@
+{
+    "Id" : "targetfilter",
+    "Name" : "TargetFilter",
+    "Version" : "${IDE_VERSION}",
+    "CompatVersion" : "${IDE_VERSION_COMPAT}",
+    "VendorId" : "qtcreatorplugin",
+    "Vendor" : "QtCreatorPlugin",
+    "Copyright" : "(C) QtCreatorPlugin contributors",
+    "License" : "MIT",
+    "Description" : "Adds a filter bar (text, on/off toggle, erase button) to the target selector popup; matching targets are listed first.",
+    "Url" : "",
+    ${IDE_PLUGIN_DEPENDENCIES}
+}
